@@ -1,4 +1,3 @@
-# AWS-EC2-Hosting-Basics[Hosting a static website on EC2 step by step.md](https://github.com/user-attachments/files/36673695/Hosting.a.static.website.on.EC2.step.by.step.md)
 # Hosting a static website on EC2: step by step
 
 22 December 2026
